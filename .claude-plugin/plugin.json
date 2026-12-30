@@ -1,0 +1,19 @@
+{
+  "name": "menopause-headache-starter",
+  "displayName": "Menopause Headaches & Migraines Guide - Free Starter",
+  "version": "1.0.0",
+  "description": "A warm, evidence-based introduction to headaches and migraine in perimenopause and after menopause for women in Canada and the United States: why hormone changes can stir up headaches, how strong the link is, what else adds up, a quick headache check-in that never diagnoses, and the warning signs that need urgent care. Informed by the personal experience of its creators, who are not doctors. Educational information only, not medical advice.",
+  "author": {
+    "name": "Kev-Dani"
+  },
+  "repository": "https://github.com/Kev-Dani/menopause-headache-starter",
+  "supportUrl": "https://github.com/Kev-Dani/menopause-headache-starter/issues",
+  "keywords": [
+    "menopause",
+    "perimenopause",
+    "migraine",
+    "headache",
+    "hormones",
+    "women's health"
+  ]
+}
